@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Usuarios - Hibernate</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            padding: 40px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .menu-item {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            text-decoration: none;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+        
+        .menu-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+        
+        .menu-item h3 {
+            font-size: 1.3em;
+            margin-bottom: 10px;
+        }
+        
+        .menu-item p {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+        
+        .icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+        
+        .info-box {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .info-box h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .info-box ul {
+            list-style: none;
+            padding-left: 20px;
+        }
+        
+        .info-box li:before {
+            content: "✓ ";
+            color: #667eea;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 CRUD Usuarios</h1>
+        <p class="subtitle">Sistema de gestión con Hibernate</p>
+        
+        <div class="menu">
+            <a href="usuarios" class="menu-item">
+                <div class="icon">👥</div>
+                <h3>Ver Usuarios</h3>
+                <p>Lista completa de usuarios</p>
+            </a>
+            
+            <a href="formulario.jsp" class="menu-item">
+                <div class="icon">➕</div>
+                <h3>Nuevo Usuario</h3>
+                <p>Agregar un usuario nuevo</p>
+            </a>
+            
+            <a href="test.jsp" class="menu-item">
+                <div class="icon">🔧</div>
+                <h3>Probar Conexión</h3>
+                <p>Verificar Hibernate y MySQL</p>
+            </a>
+        </div>
+        
+        <div class="info-box">
+            <h3>📋 Características del sistema:</h3>
+            <ul>
+                <li>Crear, Leer, Actualizar y Eliminar usuarios</li>
+                <li>Integración con Hibernate ORM</li>
+                <li>Base de datos MySQL</li>
+                <li>Interfaz web responsive</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

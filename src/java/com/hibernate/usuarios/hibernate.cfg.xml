@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+    "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+        <!-- Driver JDBC de MySQL -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        
+        <!-- URL de conexión -->
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3307/seguritech_v1?useSSL=false&amp;allowPublicKeyRetrieval=true&amp;serverTimezone=UTC</property>
+        
+        <!-- Credenciales -->
+        <property name="hibernate.connection.username">seguri_user</property>
+        <property name="hibernate.connection.password">SeguriTech123!</property>
+        
+        <!-- Dialecto MySQL -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+        
+        <!-- Mostrar SQL en consola -->
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+        
+        <!-- Crear/actualizar tablas automáticamente -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+        
+        <!-- Mapeo de clases -->
+        <mapping class="com.hibernate.usuarios.model.Usuario"/>
+    </session-factory>
+</hibernate-configuration>
